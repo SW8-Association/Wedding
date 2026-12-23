@@ -1,0 +1,261 @@
+.flight-stage {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-inline:auto;
+  width:100%;
+  max-width:465px;
+  pointer-events:none;
+}
+.flight-centre { position:relative; }
+.bouquet {
+  width:66%;
+  aspect-ratio:3/2;
+  background:url("/ornaments/phka-sla.webp") center / contain no-repeat;
+  position:absolute;
+  bottom:-5%;
+  left:17%;
+  filter:drop-shadow(0 2px 2px #6c341228);
+}
+.story-flight { margin-block:-14px 28px; }
+.story-flight .flight-centre { width:40%; }
+.story-flight .bouquet { position:static; width:100%; }
+#closing .flight-centre { width:min(40%,144px); }
+#closing .closing-crest { width:100%; }
+.dove-left, .dove-right {
+  --period:1.02s;
+  --offset:0s;
+  position:absolute;
+  width:30%;
+  max-width:134px;
+  filter:drop-shadow(0 2px 2px #67381042);
+}
+.gate-paper :is(.dove-left,.dove-right) { max-width:min(134px,15cqh); }
+.dove-left { left:-1%; }
+.dove-right { right:-1%; transform:scaleX(-1); --period:1.11s; --offset:-.22s; }
+.wedding-dove {
+  position:relative;
+  width:100%;
+  aspect-ratio:1;
+  overflow:clip;
+  content-visibility:auto;
+}
+/* One complete wingbeat occupies six rows of eight frames. Advance the column
+   and row separately so the browser only needs to composite a moving layer. */
+.wingbeat {
+  position:absolute;
+  inset:0 auto auto 0;
+  width:800%;
+  height:600%;
+  background:url("/ornaments/dove.webp") 0 0 / 100% 100% no-repeat;
+}
+@keyframes feather-column { to { transform:translateX(-100%); } }
+@keyframes feather-row { to { translate:0 -100%; } }
+@keyframes approach {
+  0% { transform:translate(-119%,26%) rotate(-16deg) scale(.66); opacity:0; }
+  32% { opacity:1; }
+  64% { transform:translate(-17%,-10%) rotate(7deg) scale(.94); }
+  100% { transform:translate(0,0); opacity:1; }
+}
+@keyframes glide {
+  0%,100% { translate:0 0; rotate:0deg; }
+  33% { translate:2% -5%; rotate:2deg; }
+  75% { translate:-2% 3%; rotate:-3deg; }
+}
+@keyframes gather {
+  from { opacity:0; translate:0 18%; }
+  to { opacity:1; translate:0 0; }
+}
+
+.petal-drift {
+  display:none;
+  pointer-events:none;
+  position:fixed;
+  inset:0;
+  z-index:51;
+  overflow:clip;
+  container-type:size;
+  /* Limit falling blossoms to the paper margins, including small phone widths. */
+  mask-image:linear-gradient(to right, black 0, black max(6.6%,50% - 306px), transparent max(7.2%,50% - 300px),
+    transparent min(92.8%,50% + 300px), black min(93.4%,50% + 306px), black 100%);
+}
+.flower-trail {
+  --size:clamp(14px,4.5cqw,25px);
+  --wind:clamp(4px,1.25cqw,20px);
+  --fall:15s;
+  --lag:-.9s;
+  --turn:5.4s;
+  --edge:clamp(12px,3.65cqw,42px);
+  position:absolute;
+  width:var(--size);
+  left:calc(var(--edge) - var(--size)/2);
+}
+.flower-trail:nth-child(even) { left:auto; right:calc(var(--edge) - var(--size)/2); --turn:4.2s; }
+.flower-trail:nth-child(2) { --lag:-7s; --fall:19s; }
+.flower-trail:nth-child(3) { --lag:-11s; --fall:17s; }
+.flower-trail:nth-child(4) { --lag:-14s; --fall:16s; }
+.flower-trail:nth-child(5) { --lag:-10s; --fall:14s; }
+.flower-trail:nth-child(6) { --lag:-3s; --fall:18s; }
+.flower-trail:nth-child(7) { --lag:-7s; --fall:17s; }
+.flower-trail:nth-child(8) { --lag:-11s; }
+.flower-trail:nth-child(9) { --lag:-2s; --fall:18s; }
+.flower-trail:nth-child(10) { --lag:-13s; --fall:19s; }
+.flower-trail:nth-child(3n+2) { --size:clamp(8px,2.7cqw,15px); --turn:3.7s; }
+.flower-trail span { display:grid; place-items:center; aspect-ratio:1; }
+.floret {
+  display:block;
+  width:100%;
+  aspect-ratio:1;
+  background:url("/ornaments/blossoms.webp") 100% 100% / 200% 200% no-repeat;
+  filter:drop-shadow(0 1px 1px #63362640);
+}
+:is(.flower-trail,.flower-shower span):nth-child(odd) .floret { background-position:0 100%; }
+:is(.flower-trail,.flower-shower span):nth-child(3n+1) .floret { background-position:0 0; }
+:is(.flower-trail,.flower-shower span):nth-child(4n) .floret { background-position:100% 0; }
+[data-effect="romduol-petals"] :is(.flower-trail,.flower-shower span) .floret { background-position-x:100%; }
+[data-effect="lotus-petals"] :is(.flower-trail,.flower-shower span) .floret { background-position-x:0; }
+[data-effect="gold-dust"] .flower-trail:nth-child(3n+2) i {
+  width:4px; height:4px; border-radius:50%;
+  background:var(--w-gold-light); box-shadow:0 0 3px var(--w-gold);
+}
+@keyframes fall {
+  from { transform:translateY(-12cqh); opacity:0; }
+  14%,86% { opacity:.94; }
+  to { transform:translateY(112cqh); opacity:0; }
+}
+@keyframes tumble {
+  0% { transform:translateX(calc(-1 * var(--wind))) rotate(12deg) rotateY(18deg); }
+  42% { transform:translateX(var(--wind)) rotate(121deg) rotateY(72deg); }
+  68% { transform:translateX(0) rotate(204deg) rotateY(146deg); }
+  100% { transform:translateX(calc(-1 * var(--wind))) rotate(295deg) rotateY(199deg); }
+}
+@keyframes breeze {
+  0%,100% { transform:translateY(0); }
+  25% { transform:translateY(-9cqh); }
+  75% { transform:translateY(9cqh); }
+}
+
+@media screen and (prefers-reduced-motion:no-preference) {
+  .gate-paper, .letter { overflow-x:clip; }
+  [data-still=false] .wingbeat, .letter:not([inert]) .in-flight .wingbeat {
+    animation:feather-column calc(var(--period) / 6) steps(8) var(--offset) infinite,
+              feather-row var(--period) steps(6) var(--offset) infinite;
+  }
+  [data-still=false] .wedding-dove {
+    animation:glide 4.7s var(--offset) ease-in-out infinite;
+  }
+  [data-still=false] .dove-right .wedding-dove { animation-duration:5.5s; animation-delay:-2.2s; }
+  .gate-stage[data-opening=false] [data-still=false] .flight-path,
+  .letter .flight-stage.entered[data-still=false] .flight-path {
+    animation:approach 1.75s cubic-bezier(.2,.62,.34,1) both;
+  }
+  .gate-stage[data-opening=false] [data-still=false] .dove-right .flight-path { animation-delay:.16s; }
+  .petal-drift { display:block; }
+  .flower-trail { animation:fall var(--fall) var(--lag) linear infinite; }
+  .flower-trail i { animation:tumble var(--turn) var(--lag) ease-in-out infinite alternate; }
+  .flower-trail:nth-child(even) i { animation-direction:alternate-reverse; }
+  @container (width < 800px) {
+    .flower-trail:nth-child(n+9) { display:none; }
+  }
+  @container (width >= 800px) {
+    .flower-trail:nth-child(3), .flower-trail:nth-child(4),
+    .flower-trail:nth-child(n+7) { --edge:calc((100cqw - 660px) * .34); }
+  }
+  @supports (animation-timeline:view()) {
+    .letter .flight-stage[data-still=false] { view-timeline:--pair; }
+    .letter .flight-stage[data-still=false] :is(.flight-path,.bouquet) {
+      animation:approach linear both;
+      animation-timeline:--pair;
+      animation-range:entry 0% cover 41%;
+    }
+    .letter .flight-stage[data-still=false] .dove-right .flight-path { animation-range:entry 14% cover 46%; }
+    .letter .flight-stage[data-still=false] .bouquet { animation-name:gather; animation-range:entry 0% cover 29%; }
+    .letter #closing .flight-stage[data-still=false] :is(.flight-path,.bouquet) {
+      animation-range:entry 0% entry 100%;
+    }
+    .letter ~ .petal-drift .flower-trail span {
+      animation:breeze ease-in-out 3 both;
+      animation-timeline:scroll(nearest block);
+    }
+    .letter ~ .petal-drift .flower-trail:nth-child(3n+2) span { animation-direction:reverse; }
+  }
+}
+
+/* The crossing occupies the gap between sections. Its clipping box never
+   intersects a QR image, a form or a portrait, even in a nested preview. */
+.section-flight { display:none; }
+@keyframes cross-paper {
+  from { transform:translateX(-105%); }
+  to { transform:translateX(100cqw); }
+}
+@keyframes bank {
+  0% { translate:0 12%; rotate:-7deg; scale:.8; }
+  32% { translate:0 -16%; rotate:6deg; scale:1; }
+  70% { translate:0 8%; rotate:11deg; scale:.94; }
+  100% { translate:0 -15%; rotate:-8deg; scale:.72; }
+}
+@keyframes shower {
+  0% { transform:translate(0,-18px) rotate(0); opacity:0; }
+  24% { opacity:.95; }
+  58% { transform:translate(14px,42px) rotate(95deg); opacity:.85; }
+  100% { transform:translate(-6px,92px) rotate(195deg); opacity:0; }
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .section-flight {
+    --cross:3.65s;
+    display:block;
+    position:relative;
+    width:100cqw;
+    height:92px;
+    overflow:clip;
+    margin:-70px calc(50% - 50cqw) 0;
+    pointer-events:none;
+  }
+  .letter-tools + div .section-flight { margin-top:-16px; }
+  .letter > div:nth-child(odd) .section-flight { transform:scaleX(-1); }
+  .letter > div:nth-child(3n) .section-flight { --cross:4.25s; }
+  .invitation[data-speed="brisk"] .section-flight { --cross:2.6s; }
+  .traveller {
+    --offset:0s;
+    --period:.84s;
+    --start:0s;
+    position:absolute;
+    width:clamp(56px,17cqw,72px);
+    aspect-ratio:1;
+    top:calc(50% - min(8.5cqw,36px));
+    overflow:clip;
+    transform:translateX(-110%);
+    filter:drop-shadow(0 2px 2px #58331155);
+  }
+  .traveller.companion {
+    --start:calc(var(--cross) * .19);
+    --period:.72s;
+    --offset:-.18s;
+    width:clamp(43px,13cqw,56px);
+    top:32%;
+  }
+  .letter:not([inert]) .in-flight .traveller {
+    animation:cross-paper var(--cross) var(--start) linear both,
+              bank var(--cross) var(--start) ease-in-out both;
+  }
+  .letter:not([inert]) .in-flight .companion { animation-direction:normal,reverse; }
+  .letter:not([inert]) .in-flight .wingbeat { animation-iteration-count:48,8; }
+  .flower-shower span {
+    --at:.14;
+    position:absolute;
+    left:calc(var(--at) * 100%);
+    width:clamp(14px,4.5cqw,24px);
+    opacity:0;
+  }
+  .flower-shower span:nth-child(2) { --at:.46; top:12%; }
+  .flower-shower span:nth-child(3) { --at:.8; }
+  .flower-shower span:nth-child(4) { --at:.31; top:8%; }
+  .flower-shower span:nth-child(5) { --at:.67; width:13px; }
+  .flower-shower span:nth-child(6) { --at:.23; width:11px; }
+  .flower-shower span:nth-child(7) { --at:.57; width:16px; }
+  .letter:not([inert]) .in-flight .flower-shower span {
+    animation:shower 2.3s calc(var(--cross) * var(--at) + .1s) ease-out both;
+  }
+  .flower-shower span:nth-child(even) i { transform:scaleX(-1) rotate(44deg); }
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Operate mode (dashboard) */
+  --color-alabaster: #faf8f4;
+  --color-ink: #1c1917;
+  --color-gold: #9a7224;
+  --color-gold-soft: #f3ead8;
+  --color-line: #e7e1d6;
+  --color-muted: #6b625a;
+  --font-sans: var(--font-kantumruy-pro), ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-great-vibes), cursive;
+
+  /* Experience mode (invitation) — resolved from per-wedding CSS vars */
+  --color-w-bg: var(--w-bg);
+  --color-w-paper: var(--w-paper);
+  --color-w-ink: var(--w-ink);
+  --color-w-muted: var(--w-muted);
+  --color-w-gold: var(--w-gold);
+  --color-w-gold-light: var(--w-gold-light);
+  --color-w-accent: var(--w-accent);
+  --color-w-btn-bg: var(--w-btn-bg);
+  --color-w-btn-ink: var(--w-btn-ink);
+  /* Latin face first: Khmer glyphs fall through to the Khmer face in mixed strings */
+  --font-display: var(--w-font-en-display), var(--w-font-kh-display), serif;
+  /* Same stack: Khmer glyphs render in the Khmer display face, Latin in the Latin one (Moul's Latin is crude) */
+  --font-kh-display: var(--w-font-en-display), var(--w-font-kh-display), serif;
+  --font-body: var(--w-font-kh-body), serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-alabaster);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+}
+
+/* Khmer rendering guardrail: room for superscript vowels & subscript consonants (ជើង) */
+.kh-prose {
+  line-height: 1.9;
+}
+:lang(km) .kh-heading,
+.kh-heading {
+  line-height: 2;
+  padding-block: 0.25em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dashboard form primitives */
+@utility input {
+  @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20 disabled:opacity-60;
+}
+@utility label {
+  @apply mb-1 block text-xs font-medium text-muted;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-alabaster hover:bg-ink/85;
+}
+@utility btn-gold {
+  @apply btn bg-gold text-white hover:bg-gold/90;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-white text-ink hover:border-gold/60 hover:bg-gold-soft/40;
+}
+@utility btn-danger {
+  @apply btn border border-red-200 bg-white text-red-700 hover:bg-red-50;
+}
+@utility card {
+  @apply rounded-xl border border-line bg-white p-5;
+}

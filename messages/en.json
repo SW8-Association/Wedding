@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "brand": "Wedding",
+    "brandKm": "ធៀបការ Digital",
+    "title": "Wedding — Digital Khmer Wedding Invitations",
+    "description": "Create luxurious digital Khmer wedding invitations and manage guests, RSVPs, seating and Chong Dai gifts in one place."
+  },
+  "landing": {
+    "studio": "Studio",
+    "eyebrow": "Khmer wedding invitations",
+    "headline": "Your love story, in the art of a Khmer invitation",
+    "sub": "Choose a design, add your names and share your wedding day in Khmer and English.",
+    "ctaStart": "Start creating",
+    "ctaDemo": "View the demo invitation",
+    "replay": "Replay",
+    "f1Title": "Automatic lunar dates",
+    "f1Body": "Gregorian dates become correct Khmer lunar dates and B.E. years.",
+    "f2Title": "Personal Telegram links",
+    "f2Body": "Preview cards greet each guest by honorific and name.",
+    "f3Title": "Guest CRM & Excel",
+    "f3Body": "Bulk import/export guests with Khmer honorifics.",
+    "f4Title": "Banquet table planner",
+    "f4Body": "10-seat tables with over-capacity warnings.",
+    "f5Title": "QR check-in",
+    "f5Body": "Scan a guest pass and see their table instantly.",
+    "f6Title": "Chong Dai ledger",
+    "f6Body": "Record USD/KHR gifts and export to Excel."
+  },
+  "dash": {
+    "viewInvitation": "View invitation",
+    "nav": { "label": "Wedding sections", "overview": "Overview", "customize": "Design", "content": "Content", "gallery": "Photos & Music", "guests": "Guests", "tables": "Tables", "checkin": "Check-in", "ledger": "Chong Dai", "wishes": "Wishes" },
+    "status": { "draft": "Draft", "published": "Published", "archived": "Archived" },
+    "weddings": {
+      "title": "Your weddings", "empty": "No weddings yet — create your first one below.", "createTitle": "Create a new wedding",
+      "groomKm": "Groom name (Khmer)", "groomEn": "Groom name (English)", "brideKm": "Bride name (Khmer)", "brideEn": "Bride name (English)",
+      "date": "Wedding date", "slug": "Link name (e.g. sokha-and-dara)", "slugTaken": "That link name is already taken.", "create": "Create wedding"
+    },
+    "editor": { "device": "Preview device", "mobile": "Mobile preview", "desktop": "Desktop preview", "language": "Preview language", "replayGate": "Replay entrance", "saved": "All changes saved", "unsaved": "Unsaved changes", "saving": "Saving…", "save": "Save changes" },
+    "customize": {
+      "title": "Live design studio", "presets": "Heritage themes", "colors": "Colors",
+      "color": { "bg": "Background", "paper": "Paper", "ink": "Ink", "muted": "Muted text", "gold": "Gold", "goldLight": "Gold shimmer", "accent": "Accent", "btnBg": "Button", "btnInk": "Button text" },
+      "typography": "Typography", "font": { "khmerDisplay": "Khmer display", "khmerBody": "Khmer body", "latinDisplay": "Latin display" },
+      "motion": "Entrance & ornament", "entrance": "Entrance gate",
+      "entranceOpt": { "palace-doors": "3D palace doors", "silk-envelope": "Wax-seal envelope", "lotus-arch": "Blooming lotus arch" },
+      "effects": {"flight":"Doves between sections","pair":"Pair","solo":"One dove","none":"None","pace":"Flight speed","gentle":"Gentle","brisk":"Brisk","density":"Flower shower","light":"Light","full":"Full","frame":"QR frame","lotus":"Lotus","plain":"Plain"},
+      "particles": "Ambient particles", "particleOpt": { "gold-dust": "Golden dust", "romduol-petals": "Romduol petals", "lotus-petals": "Lotus petals", "none": "None" },
+      "kbach": "Kbach style", "kbachOpt": { "angkor-classic": "Angkor classic", "royal-filigree": "Royal filigree", "minimal-lotus": "Minimal lotus" },
+      "khmerNumerals": "Use Khmer numerals (០១២៣) in Khmer view",
+      "sections": "Sections", "sectionsHint": "Drag to reorder, or use the arrows. Untick to hide a section.",
+      "section": { "hero": "Ceremonial hero", "parents": "Parents & invitation", "countdown": "Countdown", "story": "Love story", "schedule": "Ceremony schedule", "venues": "Venues & directions", "gallery": "Gallery", "rsvp": "RSVP & pass", "gifts": "Chong Dai gifts", "wishes": "Wishes", "closing": "Gratitude" },
+      "moveUp": "Move up", "moveDown": "Move down"
+    },
+    "content": {
+      "title": "Invitation content", "couple": "Couple", "groomName": "Groom name", "groomInitial": "Groom initial", "brideName": "Bride name", "brideInitial": "Bride initial",
+      "parents": "Parents", "groomFather": "Groom's father", "groomMother": "Groom's mother", "brideFather": "Bride's father", "brideMother": "Bride's mother",
+      "wording": "Wording", "invitationText": "Formal invitation text", "closingText": "Closing & apology text", "receptionTime": "Reception start time",
+      "schedule": "Ceremony schedule", "templateConfirm": "Replace the schedule with the traditional two-day Khmer programme?", "loadTemplate": "Load traditional Khmer template",
+      "dayLabel": "Day label", "date": "Date", "remove": "Remove", "time": "Time", "itemTitle": "Ceremony", "attire": "Attire", "addItem": "Add ceremony", "addDay": "Add day",
+      "venues": "Venues", "kind": "Type", "ceremony": "Ceremony", "reception": "Reception", "venueName": "Venue name", "address": "Address", "mapsUrl": "Google Maps link",
+      "resolve": "Resolve", "resolved": "Map link expanded.", "resolveFailed": "Could not expand that link — paste the full Google Maps URL instead.", "addVenue": "Add venue",
+      "story": "Love story", "milestoneDate": "Year / date", "changePhoto": "Change photo", "addPhoto": "Add photo", "milestoneTitle": "Title", "milestoneBody": "Story", "addMilestone": "Add milestone",
+      "khqr": "KHQR gift accounts", "showQr": "Show this QR on the invitation", "khqrHint": "Generate an official EMVCo KHQR from a Bakong ID (works with every Bakong bank app), or upload your bank's QR image.",
+      "accLabel": "Label (e.g. ABA Bank — Groom)", "currency": "Currency", "mode": "Mode", "modeDynamic": "Generate KHQR (Bakong ID)", "modeStatic": "Upload bank QR image",
+      "merchantName": "Name shown in bank app", "merchantCity": "City", "changeQr": "Replace QR image", "uploadQr": "Upload QR image", "accountNumber": "Account number (optional)",
+      "needQrImage": "Upload a QR image", "khqrValid": "Valid KHQR ✓", "addAccount": "Add account"
+    },
+    "gallery": {
+      "title": "Photos, video & music", "photos": "Pre-wedding photos", "photosHint": "Photos are compressed to WebP automatically. Tap ★ to use one in the hero arch.",
+      "upload": "Upload photos", "uploading": "Uploading {n}…", "caption": "Caption", "moveLeft": "Move left", "moveRight": "Move right", "position": "Portrait position", "x": "Horizontal", "y": "Vertical", "setHero": "Use as hero photo", "remove": "Remove",
+      "video": "Pre-wedding film (YouTube or Vimeo link)", "music": "Background music", "musicHint": "Plays when the guest opens the invitation. MP3/M4A/WAV/OGG up to 15MB.",
+      "uploadAudio": "Upload audio", "removeAudio": "Remove", "musicTitle": "Track title"
+    },
+    "settings": {
+      "title": "Publishing & settings", "status": "Status", "draft": "Draft (only you can view)", "published": "Published", "archived": "Archived",
+      "slug": "Link name", "date": "Wedding date", "primaryLocale": "Primary language", "autoApprove": "Show new wishes immediately (no moderation)",
+      "save": "Save settings", "saved": "Saved", "slugTaken": "That link name is already taken."
+    },
+    "guests": {
+      "title": "Guests", "addGuest": "Add guest", "editGuest": "Edit guest", "saveGuest": "Save guest", "cancel": "Cancel", "delete": "Delete",
+      "confirmDelete": "Delete {name}? Their RSVP and wishes stay but lose the link.", "honorific": "Honorific", "fullName": "Full name", "maxParty": "Max party size",
+      "side": "Side", "group": "Group", "phone": "Phone", "table": "Table", "unassigned": "Unassigned",
+      "sides": { "groom": "Groom", "bride": "Bride", "mutual": "Both" },
+      "groups": { "family": "Family", "friends": "Friends", "colleagues": "Colleagues", "vip": "VIP" },
+      "rsvp": { "attending": "Attending", "maybe": "Maybe", "declined": "Declined", "none": "No response" },
+      "import": "Import Excel/CSV", "imported": "Imported {n} guests. {bad} rows had errors.", "row": "Row {n}", "template": "Template", "export": "Export Excel",
+      "search": "Search name, phone, Telegram…", "allSides": "All sides", "allRsvp": "All responses", "guest": "Guest", "opened": "Opened",
+      "openedTimes": "Opened {n}×", "actions": "Actions", "checkedIn": "checked in", "empty": "No guests match.",
+      "share": "Share invitation", "shareTitle": "Invite {name}", "close": "Close", "message": "Invitation message", "copyLink": "Copy link", "copyMessage": "Copy message",
+      "copied": "Copied!", "openTelegram": "Open in Telegram", "preview": "Preview"
+    },
+    "tables": {
+      "title": "Banquet table planner", "addTable": "Add table", "number": "Table #", "label": "Label", "capacity": "Seats", "zone": "Zone", "save": "Save table", "cancel": "Cancel",
+      "numberTaken": "That table number already exists.", "tableN": "Table {n}", "edit": "Edit table", "delete": "Delete table", "confirmDelete": "Delete this table? Its guests become unassigned.",
+      "seatsUsed": "{used} / {capacity} seats", "overCapacity": "Over capacity", "unseat": "Remove {name} from table", "noTables": "No tables yet.",
+      "unassigned": "Unassigned guests", "seatsHint": "Seats = RSVP party size, or the invitation allowance if not yet answered. Declined guests are hidden.",
+      "assignTo": "Assign {name} to a table", "assign": "Assign to table…"
+    },
+    "checkin": {
+      "title": "Reception check-in", "startCamera": "Scan QR pass", "stopCamera": "Stop camera", "cameraError": "Camera unavailable", "passCode": "Pass code or invite link",
+      "checkIn": "Check in", "already": "Already checked in earlier", "welcome": "Welcome! Checked in.", "table": "Table", "party": "Guests",
+      "quickGift": "Record Chong Dai now", "notFound": "No guest found for that code.", "manual": "Manual search", "searchGuest": "Type a guest name…", "checkedIn": "Checked in"
+    },
+    "ledger": {
+      "title": "Chong Dai gift ledger", "export": "Export Excel", "totalUsd": "Total USD", "totalKhr": "Total KHR", "entries": "Entries", "addEntry": "Record a gift",
+      "giver": "Giver", "method": "Method", "note": "Note", "notePlaceholder": "Note (envelope #, etc.)", "record": "Record", "recorded": "Gift recorded.",
+      "methods": { "cash": "Cash", "aba_khqr": "ABA KHQR", "bakong_khqr": "Bakong KHQR", "acleda": "ACLEDA", "wing": "Wing", "other": "Other" },
+      "search": "Search giver or note…", "allMethods": "All methods", "delete": "Delete", "confirmDelete": "Delete this entry?", "guestReported": "guest-reported", "empty": "No gifts recorded."
+    },
+    "wishes": {
+      "title": "Wishes", "openWall": "Open LED live wall", "autoApprove": "Publish new wishes immediately", "autoApproveHint": "Turn off to review every wish before it appears on the invitation and live wall.",
+      "pending": "{n} wishes are waiting for approval.", "hidden": "Hidden", "hide": "Hide", "approve": "Approve", "delete": "Delete", "confirmDelete": "Delete this wish?", "empty": "No wishes yet."
+    },
+    "overview": {
+      "title": "Overview", "guests": "Invited guests", "seats": "{n} seats", "opened": "Links opened", "headcount": "Expected headcount", "attendingRsvps": "{n} RSVPs",
+      "checkedIn": "Checked in", "giftsUsd": "Chong Dai (USD)", "giftCount": "{n} entries", "giftsKhr": "Chong Dai (KHR)", "wishes": "Wishes", "pending": "{n} awaiting approval",
+      "rsvpBreakdown": "RSVP responses", "attending": "Attending", "maybe": "Maybe", "declined": "Declined", "noResponse": "No response", "people": "{n} people"
+    }
+  },
+  "auth": {
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "createAccount": "Create account",
+    "wait": "Please wait…",
+    "noAccount": "No account yet? Register",
+    "haveAccount": "Already have an account? Sign in",
+    "loginTitle": "Sign in to the studio",
+    "registerTitle": "Create a host account",
+    "signupClosed": "Public registration is closed. Please contact the administrator for an account.",
+    "genericError": "Something went wrong. Please try again.",
+    "signOut": "Sign out"
+  }
+}
